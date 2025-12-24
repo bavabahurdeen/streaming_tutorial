@@ -1,4 +1,3 @@
-import { Toaster } from "@/components/ui/sonner";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import type { ReactNode } from "react";
 import { BrowserRouter } from "react-router-dom";
@@ -8,7 +7,6 @@ export default function Provider({ children }: { children: ReactNode }) {
     <BrowserRouter>
       <QueryClientProvider client={queryClient}>
         {children}
-        <Toaster />
       </QueryClientProvider>
     </BrowserRouter>
   );
